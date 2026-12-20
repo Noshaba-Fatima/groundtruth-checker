@@ -1,0 +1,3 @@
+Customers can return items within 30 days.
+Refunds are issued to the original payment method.
+Shipping fees are not refundable.
